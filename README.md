@@ -4,9 +4,9 @@ Este es un repositorio de práctica para aprender el flujo de Pull Requests en G
 
 ## Acerca de
 
-Este repo fue creado para practicar como hacer un Pull Request en GitHub, desde la creacion de una rama hasta la fusion del cambio.
+Este repo fue creado para practicar cómo hacer un Pull Request en GitHub, desde la creación de una rama hasta la fusión del cambio.
 
-## Como contribuir
+## Cómo contribuir
 
 1. Crea una rama nueva.
 2. Haz tus cambios.
